@@ -20,6 +20,22 @@ DeepSeek Harness 本身**不自带任何插件索引源**，目前也没有一�
 4. 在卡片的确认框里核对来源：GitHub 仓库 `https://github.com/<owner>/allways-reconcile-board`、commit 为索引中写的 40 位 SHA、路径为仓库根目录。
 5. 确认安装 v6.0.0，检查 Plugins 页出现 AllWays Reconcile Board 且启用。
 
+## 重启后实测记录（2026-12-25 18:14–18:17，Asia/Shanghai）
+
+- 用户重启 DSH 后，Plugins 页已出现 `Installed` / `Plugin Market` / `Discover`，并可见
+  `Custom plugin indexes` 设置项。
+- 为只验证官方索引**格式与 Discover 入口**，用占位 owner `local-preview` 生成了
+  本地预览索引（commit `593cee2c312680466bd92f24a318db7ccfde0680`），仅经
+  `http://127.0.0.1:5099/dsh/index.json` 回环地址提供。
+- 在 Discover → **Add index source** 填入该地址后，出现来源
+  “AllWays Reconcile Board · Plugin index”，并显示插件卡：
+  **AllWays Reconcile Board · 6.0.0 · A你很陋室铭·私迎 · Dec 25, 2026**，状态
+  **Installed**。打开详情可见 Versions / Homepage / Source code / Commit 等字段。
+- 证据截图：`docs/screenshots/official-discover-preview.png`。
+- **这是 localhost 的本地预览，owner 是占位值、GitHub 仓库尚不存在、没有 HTTPS
+  站点；不是真实公开上线。** 真实 owner 确定后必须重新运行
+  `configure_public_urls.py` 与 `build_discover_index.py` 并替换此预览索引。
+
 ## 生成与验证索引
 
 ```bash
@@ -46,4 +62,3 @@ bundle 的真实 40 位 SHA；`engines.dsh` 为 `>=0.3.0-rc.1 <0.4.0`。没有 n
 4. 社区目录 `awesome-dsh-plugin/awesome-dsh-plugin` 的 PR（需要 GitHub 身份；不是 DeepSeek 官方门户）。
 
 在以上完成前，所有 listing `urls.*` 必须保持 `null`（目前正是如此），不能编造“真实 HTTPS 地址”。
-

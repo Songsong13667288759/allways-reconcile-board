@@ -7,8 +7,8 @@
   "pluginVersion": "6.0.0",
   "builtBy": "tools/build_editions.py",
   "buildDate": "2026-12-25",
-  "payloadFiles": 84,
-  "checksumsSha256": "bf6f3dfa6c8857ffc1f3e6afa50b24fea0322bcbfd8126bdf2b4bb8324099846",
+  "payloadFiles": 88,
+  "checksumsSha256": "d923e51768330a8ed78bfe93de9519749b0e35b9e41b7402ca70a050eff1bf17",
   "connectors": [],
   "mcpWired": false
 }

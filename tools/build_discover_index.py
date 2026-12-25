@@ -58,10 +58,10 @@ def main() -> int:
     shutil.copyfile(icon_src, out_dir / "icons" / "icon.svg")
     index = {
         "format": 1,
-        "title": {"en": "AllWays Reconcile Board · Official source", "zh": "AllWays Reconcile Board · 官方源"},
+        "title": {"en": "AllWays Reconcile Board · Plugin index", "zh": "AllWays Reconcile Board · 插件索引"},
         "description": {
-            "en": "The official plugin-index entry for AllWays Reconcile Board.",
-            "zh": "AllWays Reconcile Board 的官方插件索引条目。",
+            "en": "A self-published plugin index for AllWays Reconcile Board (not a DeepSeek-operated source).",
+            "zh": "AllWays Reconcile Board 自发布的插件索引（非 DeepSeek 运营的官方源）。",
         },
         "plugins": [{
             "name": package["name"],

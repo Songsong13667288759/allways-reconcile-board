@@ -97,6 +97,24 @@ re-captured against the v6 build).
 - Unauthenticated requests are rejected by the DSH host with 401 (the plugin does not
   bypass DSH authentication; `/allways/api/*` is not an anonymous server).
 
+### Official Discover preview (after DSH restart)
+
+- After restarting DSH, the Plugins page showed `Installed`, `Plugin Market` and
+  `Discover`; `Custom plugin indexes` was present. The experimental bundle
+  `@deepseek-ai/dsh-experimental-plugin-market-bundle` had been installed before the
+  restart and took effect afterward.
+- The official format-1 index flow was exercised against a **loopback preview**
+  (`http://127.0.0.1:5099/dsh/index.json`, placeholder owner `local-preview`, commit
+  `593cee2c312680466bd92f24a318db7ccfde0680`). Discover → Add index source accepted
+  it without errors; the listing showed “AllWays Reconcile Board · Plugin index” and
+  a card with version 6.0.0 and the status **Installed**.
+- Screenshot: `docs/screenshots/official-discover-preview.png`.
+- This is **not a public listing**: the URL is HTTP on localhost, the owner is a
+  placeholder and no GitHub repository exists yet. It proves the official Discover
+  ingestion path and our format-1 index are accepted; it does not claim official
+  review or publication. The preview index must be regenerated after a real owner
+  is configured.
+
 ## 3. Known defects found during verification and their fixes
 
 1. **Composition budget was double-clamped** to 40,000 by reusing the ledger clamp.
@@ -137,7 +155,7 @@ re-captured against the v6 build).
   required and report contents should be reviewed before sharing.
 - The public catalog search depends on external CDNs and was tested in this network
   environment; both sources can fail offline (the UI shows a retryable error).
-- No live marketplace acceptance or listing exists yet. The prepared CN/Global listing
+- No public marketplace acceptance or listing exists yet. The prepared CN/Global listing
   files and submission guide are materials, not evidence of approval. The 16 vendor
   market dossiers are a research/navigation matrix, not submissions.
 - A full automated visual/pixel-diff suite was not added; screenshots are an observed
@@ -153,10 +171,10 @@ benchmark, not a production SLA. It is retained as an order-of-magnitude referen
 
 ## 6. Packaging and final reload
 
-- `python3 tools/build_editions.py` produced the v6 self-contained CN (84 files) and Global (85 files) bundles
+- `python3 tools/build_editions.py` produced the v6 self-contained CN (88 files) and Global (89 files) bundles
   and refreshed `RELEASE.json` / `CHECKSUMS.sha256`; a second build produces identical
   ZIP SHA-256 values, and `--check` verifies `dist/SHA256SUMS.txt`. It does not publish
-  anything.
+  anything. Final SHA-256 values are in `dist/SHA256SUMS.txt`.
 - After the last source change the plugin was reloaded with
   `plugin_manager.set_plugin` (`enabled:true`, `application:applied`) and
   `GET /allways/api/state` returned product 6.0.0 with summary plugin_version
