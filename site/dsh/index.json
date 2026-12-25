@@ -21,9 +21,9 @@
       },
       "icon": "icons/icon.svg",
       "author": "A你很陋室铭·私迎",
-      "homepage": "https://local-preview.github.io/allways-reconcile-board/",
+      "homepage": "https://songsong13667288759.github.io/allways-reconcile-board/",
       "repository": {
-        "url": "https://github.com/local-preview/allways-reconcile-board"
+        "url": "https://github.com/Songsong13667288759/allways-reconcile-board"
       },
       "versions": [
         {
@@ -31,8 +31,8 @@
           "publishTimestamp": 1798156800,
           "source": {
             "type": "git",
-            "url": "https://github.com/local-preview/allways-reconcile-board",
-            "commit": "593cee2c312680466bd92f24a318db7ccfde0680"
+            "url": "https://github.com/Songsong13667288759/allways-reconcile-board",
+            "commit": "86b907aebcb18c94ee11a1ecd6f27386bbac859c"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0"

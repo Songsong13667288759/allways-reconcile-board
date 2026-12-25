@@ -1,8 +1,8 @@
 # Template for awesome-dsh-plugin/awesome-dsh-plugin
 # Repository: https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
 #
-# BEFORE SUBMITTING:
-#   1. Replace REPLACE_ME with your real GitHub owner.
+# Configured for the public repository (verify the repository and Release before opening the PR):
+#   1. Replace Songsong13667288759 with your real GitHub owner.
 #   2. Make the repository public and upload marketplace/icon-512.png to it.
 #   3. Rename this file to: data/plugins/<owner>__allways-reconcile-board.yml
 #   4. Remove tarball until a real GitHub Release asset exists.
@@ -10,7 +10,7 @@
 #
 # The catalog's current contribution guide, category list and field validation
 # are authoritative; check them again on the day you submit.
-url: https://github.com/REPLACE_ME/allways-reconcile-board
+url: https://github.com/Songsong13667288759/allways-reconcile-board
 name: AllWays Reconcile Board
 category: ui
 description:
@@ -21,5 +21,5 @@ description:
   zh: >-
     DeepSeek Harness 原生 Bundle：六相符对账、带引用的分层上下文账本、
     会话目录内的安全文件工作台与只读公开插件目录搜索，合于一个会话视图。
-icon: https://raw.githubusercontent.com/REPLACE_ME/allways-reconcile-board/main/marketplace/icon-512.png
-# tarball: https://github.com/REPLACE_ME/allways-reconcile-board/releases/download/v6.0.0/allways-reconcile-board-6.0.0.tgz
+icon: https://raw.githubusercontent.com/Songsong13667288759/allways-reconcile-board/main/marketplace/icon-512.png
+tarball: https://github.com/Songsong13667288759/allways-reconcile-board/releases/download/v6.0.0/allways-reconcile-board-6.0.0.tgz

@@ -8,7 +8,7 @@
   "builtBy": "tools/build_editions.py",
   "buildDate": "2026-12-25",
   "payloadFiles": 88,
-  "checksumsSha256": "d923e51768330a8ed78bfe93de9519749b0e35b9e41b7402ca70a050eff1bf17",
+  "checksumsSha256": "d977fb3f14c7313927862731f21c5263e8b16339913fbee2a8f95a5d26973f5b",
   "connectors": [],
   "mcpWired": false
 }

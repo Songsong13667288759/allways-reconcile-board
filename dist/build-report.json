@@ -5,12 +5,12 @@
   "archives": [
     {
       "name": "AllWays_Reconcile_Board_v6.0.0_cn.zip",
-      "sha256": "bde12815c40bb9216082a5308bd8262628e6031eb9b06a085952cad37dcb575b",
+      "sha256": "8525714b3ceb107667246d0ae6454c7b5bfbead47a57aa10916de82541717430",
       "files": 88
     },
     {
       "name": "AllWays_Reconcile_Board_v6.0.0_global.zip",
-      "sha256": "89c57f367c482e1d4a7a4b6e3fb580d4a5ebe992d2757cc011253c08da0af087",
+      "sha256": "d76f21b7b947c367c2faa87f0fe08e77bf0d8fe8947210268701e1a7725d2b20",
       "files": 89
     }
   ]
