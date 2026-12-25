@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.1.0",
+  "edition": "global",
+  "editionLabel": "Global / English-first",
+  "pluginIdentifier": "allways-reconcile-board",
+  "pluginVersion": "6.0.0",
+  "displayName": "AllWays Reconcile Board — One view for truth",
+  "tagline": "Every ledger, reconciled. Every number gets an evidence trail you can retrace.",
+  "shortDescription": "A five-in-one native DeepSeek Harness bundle: six-way reconciliation, a layered context ledger, a contained workspace workbench, read-only public plugin catalog search and an offline security review.",
+  "longDescription": "AllWays Reconcile Board is a native DeepSeek Harness bundle that composes four reconciliation and context workflows into one conversation view. Reconcile runs a deterministic six-dimension check over four ledgers, 11 industry profiles, optional deep SHA-256 verification, baseline drift, and a hash-chained audit log with standalone offline verification. Context reads live DSH tokenMeter pressure, scans the current session cwd, and turns selected files into a budgeted, citation-bearing, extractive three-layer context ledger without calling an LLM. Workbench is a file tree, filter, text editor with atomic saves, rollback and read-only git state, confined to the session working directory and rejecting symlink escapes. Market offers read-only search over the public dsh-plugin-catalog index via unpkg with jsDelivr fallback; installing and updating stay in DSH Market. The bundle registers six allways_* model tools that share the same authenticated HTTP backend as the board. Everything except a user-initiated catalog search is local; there is no telemetry and no credential is shipped. Honest limits: only the music profile is validated against real data; the other nine are configured. Missing evidence yields WARN, never a made-up PASS. Security Review adds a deterministic offline scan for credentials and personal-data patterns, path boundaries, audit evidence, backup and governance controls: 0–100 score, 13 weighted controls, masked findings and 16 actionable network-security and data-resilience recommendations, with an opt-in exported report. All data stays local except the explicit catalog search.",
+  "developerName": "A你很陋室铭·私迎",
+  "license": "MIT",
+  "category": "productivity",
+  "categories": [
+    "productivity",
+    "developer-tools",
+    "data-analysis"
+  ],
+  "features": [
+    "Native DSH bundle: one AllWays Board conversation view plus six allways_* model tools sharing one backend",
+    "Six-way reconciliation: account connection, entity index, physical assets, reports, layered definitions and rights; 11 industry profiles",
+    "Deep SHA-256 verification, baseline drift comparison and hash-chained audit with standalone offline verification",
+    "Context: live DSH tokenMeter pressure, a seven-category composition scan and a 400–40,000 budget extractive ledger with citations",
+    "Workbench: session-cwd-confined file tree, filter, editor, atomic save, rollback and read-only git status",
+    "Market: read-only search of the public dsh-plugin-catalog (unpkg primary, jsDelivr fallback, 10-minute cache); it never installs",
+    "Bilingual UI (English / 简体中文) that follows DSH theme tokens; all five panels share one session and workspace",
+    "No telemetry, no credentials, no LLM scanning; missing evidence is WARN and industry state is machine-readable (verified / configured)",
+    "Security: 13 weighted controls across six domains, masked credential/personal-data findings, a 0–100 score and 16 actionable network-security and data-resilience recommendations; read-only and offline"
+  ],
+  "capabilities": [
+    {
+      "id": "ledger",
+      "title": "Six-way reconciliation",
+      "summary": "Four ledgers, six dimensions, industry profiles, deep checks, baseline drift and hash-chained audit — all offline."
+    },
+    {
+      "id": "context",
+      "title": "Layered context ledger",
+      "summary": "Live token pressure, workspace composition scan and a sourced, line-numbered extractive ledger."
+    },
+    {
+      "id": "workbench",
+      "title": "Contained workspace workbench",
+      "summary": "Browse, edit and atomically save text files inside the session cwd; symlink escapes are rejected."
+    },
+    {
+      "id": "market",
+      "title": "Public plugin catalog",
+      "summary": "Read-only search of the public DSH catalog with an installed-baseline card; install and update stay in DSH Market."
+    },
+    {
+      "id": "security",
+      "title": "Network and data security review",
+      "summary": "Offline scans for credential and personal-data patterns, path boundaries, audit evidence, backup and governance controls, with a score, 13 controls, masked findings and 16 actionable recommendations."
+    }
+  ],
+  "starterPrompts": [
+    "Run the six-way check and explain each dimension",
+    "Show this session's context composition and build a cited ledger from three files",
+    "Open a file in this workspace and save an edit",
+    "Search the community for DSH plugins about context",
+    "Run a security review of this workspace and explain the score and priority actions"
+  ],
+  "brandColor": "#2563EB",
+  "countries": [
+    "GLOBAL"
+  ],
+  "locales": [
+    "en",
+    "zh-CN"
+  ],
+  "monetization": {
+    "model": "free",
+    "inAppPurchases": false
+  },
+  "compliance": {
+    "localFirst": true,
+    "networkCalls": "Catalog search only: user-triggered read-only GET to unpkg (fallback jsDelivr) for the public dsh-plugin-catalog index. No session content, file paths or prompts are sent. No telemetry.",
+    "networkEndpoints": [
+      "https://unpkg.com/dsh-plugin-catalog/index.json",
+      "https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json"
+    ],
+    "telemetry": "none",
+    "personalDataCollected": "none",
+    "mcpConnector": false,
+    "authentication": "inherits DSH web authentication; no own account or API key",
+    "filesystem": "current session cwd only; reads up to 512 KiB, writes up to 2 MiB, symlink escapes denied",
+    "llmCalls": "none from reconciliation, composition scan, ledger or workbench"
+  },
+  "requirements": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0",
+    "testedOn": "0.3.0-rc.5 (macOS)",
+    "node": ">=20",
+    "python": "3 (standard library only; optional, needed for Reconcile and Context ledger)",
+    "platforms": [
+      "macOS verified",
+      "Linux expected",
+      "Windows untested"
+    ]
+  },
+  "reviewMaterials": {
+    "inPackage": [
+      "LICENSE",
+      "PRIVACY.md",
+      "SECURITY.md",
+      "CHANGELOG.md",
+      "docs/VERIFICATION.md",
+      "docs/DETAIL.md",
+      "docs/ARCHITECTURE.md",
+      "docs/THREAT_MODEL.md",
+      "docs/screenshots/board-overview.png",
+      "docs/screenshots/security-review.png",
+      "docs/screenshots/reconcile-audit.png",
+      "tests/CASES.md",
+      "tests/test_dsh.mjs",
+      "tests/test_plugin.py",
+      "profiles/industries.json",
+      "marketplace/BENCHMARK.md"
+    ],
+    "outsidePackage": [
+      "Public source repository URL (publisher must fill a real value)",
+      "Publisher identity details",
+      "Listing PR with a real GitHub-hosted icon (see SUBMISSION_GUIDE.md)",
+      "Optional demo GIF or video"
+    ]
+  },
+  "urls": {
+    "sourceRepository": null,
+    "website": null,
+    "support": null,
+    "privacyPolicy": null,
+    "termsOfService": null,
+    "note": "The publisher must fill real HTTPS addresses before submission. Do not invent links."
+  }
+}

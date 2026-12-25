@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.1.0",
+  "edition": "cn",
+  "editionLabel": "国内版 · Domestic (CN)",
+  "pluginIdentifier": "allways-reconcile-board",
+  "pluginVersion": "6.0.0",
+  "displayName": "AllWays Reconcile Board · 全能对账中枢",
+  "tagline": "一屏把账、实、凭据、上下文放进同一条可追溯的证据链。",
+  "shortDescription": "五合一 DSH 原生插件：六相符对账、上下文账本、安全文件工作台、公开插件目录搜索与离线网络安全体检。",
+  "longDescription": "AllWays Reconcile Board 是 DeepSeek Harness 原生 Bundle，以一个会话视图整合五类对账、上下文与安全治理工作流。Reconcile 以四本账、四层与六个维度做确定性核对，支持 11 个行业档位、深度 SHA-256、基线漂移、链式审计与离线验证。Context 读取 DSH tokenMeter 的实时压力，扫描当前会话 cwd 的上下文构成，并把选中材料按预算抽取成带来源与行号的三层账本（不调用 LLM）。Workbench 提供限制在当前会话 cwd 内的文件树、筛选、文本编辑、原子保存、回滚与只读 Git 提示。Market 只读搜索公开 dsh-plugin-catalog 索引，安装升级仍由 DSH Market 完成。Security 体检用确定性离线扫描检查凭据与个人信息、路径边界、审计链、备份与治理证据，给出 0–100 分、13 项控制、脱敏发现与 16 条网络与数据韧性建议，可由用户主动导出报告；插件注册 6 个 allways_* 模型工具，接口经 DSH webServer 的登录保护。除用户主动发起的目录搜索外全部本地运行；无遥测、无凭据。诚实边界：只有 music 档位用真实数据验证，其余 9 个行业 configured；缺证据只 WARN，不伪造 PASS。",
+  "developerName": "A你很陋室铭·私迎",
+  "license": "MIT",
+  "category": "productivity",
+  "categories": [
+    "productivity",
+    "developer-tools",
+    "data-analysis"
+  ],
+  "features": [
+    "DSH 原生 Bundle：一个 AllWays Board 会话视图 + 6 个 allways_* 模型工具，共享同一后端",
+    "六维六相符：账号连接、实体索引、资产实物、清单报表、口径分层、内容与权属；11 个行业档位",
+    "深度 SHA-256、基线漂移对比、链式 SHA-256 审计与独立离线校验",
+    "Context：DSH tokenMeter 实时压力 + 7 类上下文构成 + 400–40,000 预算的带引用抽取式账本",
+    "Workbench：会话 cwd 边界内的文件树、过滤器、编辑器、原子保存、回滚与只读 Git 状态",
+    "Market：只读搜索公开 dsh-plugin-catalog（unpkg 优先、jsDelivr 回退，10 分钟缓存），不代装",
+    "中英双语、跟随 DSH 主题 token、五个面板共享同一会话与工作区",
+    "无遥测、无凭据、无 LLM 扫描；缺证据 WARN，行业状态机器可读（verified / configured）",
+    "Security：13 项带权重控制、6 个安全域、脱敏凭据/个人信息发现、0–100 分与 16 条网络与数据韧性建议；离线只读"
+  ],
+  "capabilities": [
+    {
+      "id": "ledger",
+      "title": "六相符实时对账",
+      "summary": "四本账、六维核对、行业档位、深度校验、基线漂移与哈希链审计，全部离线运行。"
+    },
+    {
+      "id": "context",
+      "title": "分层上下文账本",
+      "summary": "实时 token 压力、工作区构成扫描、带来源和行号的分层抽取账本。"
+    },
+    {
+      "id": "workbench",
+      "title": "安全侧栏工作台",
+      "summary": "在会话 cwd 约束内浏览、编辑和原子保存文本文件；符号链接逃逸被拒绝。"
+    },
+    {
+      "id": "market",
+      "title": "公开插件市集",
+      "summary": "只读搜索 DSH 公共目录并查看已安装四件套基线；安装与升级留在 DSH Market。"
+    },
+    {
+      "id": "security",
+      "title": "网络与数据安全体检",
+      "summary": "离线扫描凭据与个人信息模式，检查路径边界、审计链、备份与治理证据，给出评分、13 项控制、脱敏发现与 16 条可执行建议。"
+    }
+  ],
+  "starterPrompts": [
+    "跑一下六相符核对，并把结果按维度解释给我",
+    "看看当前会话的上下文构成，挑三份材料做成带引用的账本",
+    "在这块工作区里打开并保存文件",
+    "搜索社区里和 context 有关的 DSH 插件",
+    "给当前工作区做一次网络安全体检，解释得分和优先行动"
+  ],
+  "brandColor": "#2563EB",
+  "countries": [
+    "CN"
+  ],
+  "locales": [
+    "zh-CN",
+    "en"
+  ],
+  "monetization": {
+    "model": "free",
+    "inAppPurchases": false
+  },
+  "compliance": {
+    "localFirst": true,
+    "networkCalls": "Catalog search only: user-triggered read-only GET to unpkg (fallback jsDelivr) for the public dsh-plugin-catalog index. No session content, file paths or prompts are sent. No telemetry.",
+    "networkEndpoints": [
+      "https://unpkg.com/dsh-plugin-catalog/index.json",
+      "https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json"
+    ],
+    "telemetry": "none",
+    "personalDataCollected": "none",
+    "mcpConnector": false,
+    "authentication": "inherits DSH web authentication; no own account or API key",
+    "filesystem": "current session cwd only; reads up to 512 KiB, writes up to 2 MiB, symlink escapes denied",
+    "llmCalls": "none from reconciliation, composition scan, ledger or workbench"
+  },
+  "requirements": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0",
+    "testedOn": "0.3.0-rc.5 (macOS)",
+    "node": ">=20",
+    "python": "3 (standard library only, optional: required for Reconcile and Context ledger)",
+    "platforms": [
+      "macOS verified",
+      "Linux expected",
+      "Windows untested"
+    ]
+  },
+  "reviewMaterials": {
+    "inPackage": [
+      "LICENSE",
+      "PRIVACY.md",
+      "SECURITY.md",
+      "CHANGELOG.md",
+      "docs/VERIFICATION.md",
+      "docs/DETAIL.md",
+      "docs/ARCHITECTURE.md",
+      "docs/THREAT_MODEL.md",
+      "docs/screenshots/board-overview.png",
+      "docs/screenshots/security-review.png",
+      "docs/screenshots/reconcile-audit.png",
+      "tests/CASES.md",
+      "tests/test_dsh.mjs",
+      "tests/test_plugin.py",
+      "profiles/industries.json",
+      "marketplace/BENCHMARK.md"
+    ],
+    "outsidePackage": [
+      "公开源码仓库 URL（发布主体待填真实值）",
+      "开发者实名主体信息",
+      "带真实 GitHub 图标的上架条目 PR（见 SUBMISSION_GUIDE.md）",
+      "可选演示动图/视频"
+    ]
+  },
+  "urls": {
+    "sourceRepository": null,
+    "website": null,
+    "support": null,
+    "privacyPolicy": null,
+    "termsOfService": null,
+    "note": "上架前由发布主体填写真实 HTTPS 地址，不得编造链接。"
+  }
+}

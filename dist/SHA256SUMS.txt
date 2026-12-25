@@ -1,0 +1,2 @@
+b8a4a83188fdbd3c5edc619b419a27611251d25463ddf32765d56b0a0b173b0a  AllWays_Reconcile_Board_v6.0.0_cn.zip
+1a995ffdd88a5e47186fc1bf691a1ef085f6a4ee19d3b517182da7ec1acd890e  AllWays_Reconcile_Board_v6.0.0_global.zip

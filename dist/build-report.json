@@ -1,0 +1,17 @@
+{
+  "version": "6.0.0",
+  "schema": "allways-build-report/1",
+  "buildDate": "2026-12-25",
+  "archives": [
+    {
+      "name": "AllWays_Reconcile_Board_v6.0.0_cn.zip",
+      "sha256": "b8a4a83188fdbd3c5edc619b419a27611251d25463ddf32765d56b0a0b173b0a",
+      "files": 84
+    },
+    {
+      "name": "AllWays_Reconcile_Board_v6.0.0_global.zip",
+      "sha256": "1a995ffdd88a5e47186fc1bf691a1ef085f6a4ee19d3b517182da7ec1acd890e",
+      "files": 85
+    }
+  ]
+}

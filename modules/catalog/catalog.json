@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0.0",
+  "pluginIdentifier": "allways-reconcile-board",
+  "pluginVersion": "6.0.0",
+  "updated": "2026-12-25",
+  "note": "Local capability catalog. 'parityOf' names the DSH ecosystem plugin whose capability CLASS is independently re-implemented here in Python standard library; no third-party code is bundled and no affiliation is claimed.",
+  "entries": [
+    {
+      "id": "six-check",
+      "name": "Six-way reconciliation engine",
+      "nameZh": "六相符核对引擎",
+      "kind": "module",
+      "surface": "cli",
+      "status": "bundled",
+      "tags": ["core", "reconciliation", "audit", "finance", "六相符", "对账"],
+      "entry": "skills/six-way-reconcile-dashboard/scripts/six_check.py",
+      "summary": "Six-dimension local reconciliation with industry profiles, chained SHA-256 audit log and optional SHA-256 deep mode.",
+      "summaryZh": "六维本地核对：行业配置、链式 SHA-256 审计日志、可选深度 SHA-256。"
+    },
+    {
+      "id": "baseline-drift",
+      "name": "Baseline snapshot & drift",
+      "nameZh": "基线快照与漂移对比",
+      "kind": "module",
+      "surface": "cli",
+      "status": "bundled",
+      "tags": ["drift", "baseline", "continuous", "基线", "漂移"],
+      "entry": "skills/six-way-reconcile-dashboard/scripts/six_check.py",
+      "summary": "--save-baseline / --compare-baseline report new FAILs, new WARNs and resolved items between runs.",
+      "summaryZh": "--save-baseline / --compare-baseline 逐项报告新增 FAIL、新增 WARN 与已消除项。"
+    },
+    {
+      "id": "mcp-server",
+      "name": "Read-only MCP stdio server",
+      "nameZh": "只读 MCP stdio 服务",
+      "kind": "module",
+      "surface": "mcp",
+      "status": "bundled",
+      "tags": ["mcp", "connector", "tools", "stdio", "连接器"],
+      "entry": "mcp/server.py",
+      "summary": "Zero-auth, zero-network MCP server exposing four annotated tools; wired in the Global edition via mcp.json.",
+      "summaryZh": "零授权、零网络的 MCP 服务，四个带注解工具；海外版通过 mcp.json 启用。",
+      "parityOf": null
+    },
+    {
+      "id": "ctx-ledger",
+      "name": "Layered context ledger",
+      "nameZh": "分层上下文账本",
+      "kind": "module",
+      "surface": "cli",
+      "status": "bundled",
+      "tags": ["context", "compression", "ledger", "budget", "上下文", "压缩"],
+      "entry": "modules/ctx_ledger.py",
+      "summary": "Extractive, provenance-preserving layered compression (L3 digest / L1 facts / L2 narrative) inside a token budget.",
+      "summaryZh": "抽取式、保留溯源的分层压缩（L3 摘要 / L1 关键事实 / L2 叙述要点），严格落在 token 预算内。",
+      "parityOf": "billion-context"
+    },
+    {
+      "id": "ctx-inspect",
+      "name": "Context composition inspector",
+      "nameZh": "上下文构成透视",
+      "kind": "module",
+      "surface": "cli",
+      "status": "bundled",
+      "tags": ["context", "dashboard", "tokens", "snapshot", "上下文", "透视"],
+      "entry": "modules/ctx_inspect.py",
+      "summary": "Token estimates by category, top contributors, budget fit, audit actors and snapshot-to-snapshot evolution.",
+      "summaryZh": "按分类估算 token、最大占用文件、预算占用、审计主体，以及快照到快照的演进对比。",
+      "parityOf": "dsh-context"
+    },
+    {
+      "id": "workbench",
+      "name": "Offline sidebar workbench",
+      "nameZh": "离线侧栏工作台",
+      "kind": "module",
+      "surface": "cli",
+      "status": "bundled",
+      "tags": ["sidebar", "workbench", "files", "git", "ui", "侧栏", "工作台"],
+      "entry": "modules/workbench.py",
+      "summary": "One self-contained HTML file with file preview, reconciliation, audit, read-only Git panel and third-party tab registration.",
+      "summaryZh": "单文件自包含 HTML：文件预览、六相符核对、审计链、只读 Git 面板与第三方 Tab 注册。",
+      "parityOf": "Better Sidebar"
+    },
+    {
+      "id": "catalog",
+      "name": "Capability catalog",
+      "nameZh": "能力目录（市场浏览）",
+      "kind": "module",
+      "surface": "cli",
+      "status": "bundled",
+      "tags": ["market", "catalog", "search", "listing", "市场", "目录", "搜索"],
+      "entry": "modules/catalog.py",
+      "summary": "Browse, search and integrity-check bundled capabilities and export per-edition marketplace listing excerpts.",
+      "summaryZh": "浏览、搜索、校验内置能力完整性，并导出按版本（国内/海外）的上架清单摘录。",
+      "parityOf": "dsh-market"
+    }
+  ]
+}

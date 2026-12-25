@@ -1,0 +1,14 @@
+{
+  "edition": "cn",
+  "editionLabel": "国内版 / Domestic (CN)",
+  "package": "allways-reconcile-board",
+  "pluginIdentifier": "allways-reconcile-board",
+  "version": "6.0.0",
+  "pluginVersion": "6.0.0",
+  "builtBy": "tools/build_editions.py",
+  "buildDate": "2026-12-25",
+  "payloadFiles": 83,
+  "checksumsSha256": "dc0e0e8b411a00d517d26d3dc018449e76881aa74d241d66c9f93204d81b5d8a",
+  "connectors": [],
+  "mcpWired": false
+}

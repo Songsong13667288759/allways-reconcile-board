@@ -1,0 +1,70 @@
+{
+  "name": "allways-reconcile-board",
+  "version": "6.0.0",
+  "description": "AllWays Reconcile Board — six-way reconciliation, layered context, workspace workbench, plugin market and offline security review in one native DeepSeek Harness bundle.",
+  "license": "MIT",
+  "author": "A你很陋室铭·私迎",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "reconciliation",
+    "six-way",
+    "context",
+    "marketplace",
+    "workbench",
+    "security"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "profiles",
+    "skills",
+    "modules",
+    "mcp",
+    "docs",
+    "marketplace",
+    "references",
+    "tools",
+    "tests",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "RELEASE.json",
+    "CHECKSUMS.sha256"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/test_dsh.mjs && python3 tests/test_plugin.py",
+    "build": "python3 tools/build_editions.py"
+  }
+}

@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a focused improvement or new evidence-backed capability.
+title: '[feature] '
+labels: ['enhancement']
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to accomplish, and what blocks you today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the smallest useful improvement and how success could be checked.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints or tradeoffs
+      description: Privacy, offline behaviour, compatibility, evidence quality, or other limits to preserve.
+    validations:
+      required: false
+

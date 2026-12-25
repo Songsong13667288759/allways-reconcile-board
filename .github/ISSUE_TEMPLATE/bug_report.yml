@@ -1,0 +1,55 @@
+name: Bug report
+description: Report a reproducible problem with AllWays Reconcile Board.
+title: '[bug] '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make the board more reliable. Please remove tokens, credentials, personal data and confidential file contents before posting. Security vulnerabilities should be reported privately through GitHub Security Advisories (see SECURITY.md).
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH version
+      placeholder: e.g. 0.3.0-rc.5
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - CN
+        - Global
+        - From source
+    validations:
+      required: true
+  - type: dropdown
+    id: panel
+    attributes:
+      label: Panel
+      options:
+        - Reconcile
+        - Context
+        - Workbench
+        - Market
+        - Security
+        - Install / startup
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include steps to reproduce, expected and actual results.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Redacted diagnostics
+      description: Error text or screenshots with secrets/personal data removed.
+    validations:
+      required: false
+

@@ -1,0 +1,14 @@
+{
+  "edition": "global",
+  "editionLabel": "Global / English-first",
+  "package": "allways-reconcile-board",
+  "pluginIdentifier": "allways-reconcile-board",
+  "version": "6.0.0",
+  "pluginVersion": "6.0.0",
+  "builtBy": "tools/build_editions.py",
+  "buildDate": "2026-12-25",
+  "payloadFiles": 85,
+  "checksumsSha256": "742dfd02037481ca758c0a767b028686c4b9388fbe4b978fc4019c570906ec86",
+  "connectors": [],
+  "mcpWired": false
+}

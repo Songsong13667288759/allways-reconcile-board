@@ -1,0 +1,317 @@
+{
+  "schemaVersion": "1.0.0",
+  "policyVersion": "six-way-2.0",
+  "description": "Cross-industry profiles for AllWays Reconcile Board. The reconciliation core is industry-agnostic; a profile only supplies naming, entity keys, asset types, compliance cues and interface examples. Music is the first verified category, not a prerequisite.",
+  "universal": {
+    "label": "通用跨行业 / Universal Cross-Industry",
+    "entityKey": "entity_id",
+    "dimensions": [
+      "一 · 账号连接",
+      "二 · 实体索引",
+      "三 · 资产实物",
+      "四 · 清单报表",
+      "五 · 口径分层",
+      "六 · 内容与权属"
+    ],
+    "dimensionsEn": [
+      "1 · Connection",
+      "2 · Entity Index",
+      "3 · Asset Integrity",
+      "4 · Reports",
+      "5 · Scope Layers",
+      "6 · Ownership & Compliance"
+    ],
+    "ledgers": [
+      "权益账",
+      "业务对象账",
+      "资产账",
+      "合规账"
+    ],
+    "ledgersEn": [
+      "Entitlement Ledger",
+      "Entity Ledger",
+      "Asset Ledger",
+      "Compliance Ledger"
+    ],
+    "assetExamples": [
+      "文档",
+      "图片",
+      "音视频",
+      "数据导出",
+      "合同",
+      "发票",
+      "报表",
+      "模型产物"
+    ],
+    "complianceCues": [
+      "定稿",
+      "权属",
+      "授权",
+      "审核",
+      "SHA",
+      "署名",
+      "合规",
+      "证据"
+    ],
+    "p0": [
+      "只读事件流 / Webhook：对象创建、删除、状态变更、权益变动、产物就绪",
+      "全量业务对象与资产清单 API：一次枚举主键、状态与下载直链",
+      "逐笔权益/积分/资金账本 API：可用 / 赠送 / 冻结，返回前后余额与冲正记录"
+    ],
+    "p1": [
+      "跨端资产映射 API：主键 ↔ 门户条目 ↔ 跨系统对象 ↔ 衍生任务",
+      "发布/流转前合规预检：拦截禁填字段、违规署名与越权内容"
+    ],
+    "p2": [
+      "同步幂等与去重：事件 ID 全局唯一，重放不重复扣费、不重复入库"
+    ],
+    "status": "framework"
+  },
+  "industries": {
+    "music": {
+      "label": "音乐与音频（首个已验证类别）",
+      "labelEn": "Music & Audio (first verified category)",
+      "status": "verified",
+      "entityKey": "songId",
+      "assetExamples": [
+        "WAV",
+        "MP3",
+        "分轨",
+        "歌词",
+        "封面"
+      ],
+      "complianceCues": [
+        "读音",
+        "āi",
+        "审核",
+        "SHA",
+        "署名",
+        "定稿",
+        "版权"
+      ],
+      "p1": [
+        "跨端资产映射 API：songId ↔ 主站条目 ↔ 复刻音色 timbre_id ↔ AI 唱任务",
+        "发行前合规预检：拦截歌词栏平台/网站/账号/广告字样与非歌词署名"
+      ]
+    },
+    "ecommerce": {
+      "label": "电商与零售",
+      "labelEn": "E-commerce & Retail",
+      "status": "configured",
+      "entityKey": "order_id / sku_id",
+      "assetExamples": [
+        "订单",
+        "商品主图",
+        "物流单",
+        "发票",
+        "售后凭证"
+      ],
+      "complianceCues": [
+        "发票",
+        "三包",
+        "价保",
+        "退款",
+        "授权",
+        "对账"
+      ],
+      "p1": [
+        "订单映射：order_id ↔ 支付流水 ↔ 发货单 ↔ 开票记录",
+        "发布前合规预检：广告法禁用词、价格标示与授权资质"
+      ]
+    },
+    "finance": {
+      "label": "金融与支付",
+      "labelEn": "Finance & Payments",
+      "status": "configured",
+      "entityKey": "account_id / transaction_id",
+      "assetExamples": [
+        "对账单",
+        "回单",
+        "合同",
+        "风控报告"
+      ],
+      "complianceCues": [
+        "冲正",
+        "对账",
+        "清算",
+        "授信",
+        "合规",
+        "留痕"
+      ],
+      "p1": [
+        "交易映射：transaction_id ↔ 清算批次 ↔ 总账凭证 ↔ 监管报送",
+        "发布前合规预检：双录、适当性与敏感字段脱敏"
+      ]
+    },
+    "saas": {
+      "label": "SaaS 与订阅服务",
+      "labelEn": "SaaS & Subscriptions",
+      "status": "configured",
+      "entityKey": "subscription_id / usage_event_id",
+      "assetExamples": [
+        "用量明细",
+        "账单",
+        "发票",
+        "SLA 报告"
+      ],
+      "complianceCues": [
+        "计费",
+        "额度",
+        "试用",
+        "续费",
+        "合规",
+        "审计"
+      ],
+      "p1": [
+        "订阅映射：subscription_id ↔ 用量事件 ↔ 账单 ↔ 收款",
+        "发布前合规预检：套餐计费口径、试用转正与退款条款"
+      ]
+    },
+    "logistics": {
+      "label": "物流与供应链",
+      "labelEn": "Logistics & Supply Chain",
+      "status": "configured",
+      "entityKey": "waybill_id / batch_id",
+      "assetExamples": [
+        "运单",
+        "签收单",
+        "装箱单",
+        "报关单"
+      ],
+      "complianceCues": [
+        "签收",
+        "异常",
+        "理赔",
+        "温控",
+        "报关",
+        "留痕"
+      ],
+      "p1": [
+        "运单映射：waybill_id ↔ 仓内批次 ↔ 干线运输 ↔ 签收结算",
+        "流转前合规预检：危化品、温控与禁运规则"
+      ]
+    },
+    "healthcare": {
+      "label": "医疗与健康",
+      "labelEn": "Healthcare",
+      "status": "configured",
+      "entityKey": "patient_case_id / order_id",
+      "assetExamples": [
+        "病历",
+        "检查报告",
+        "处方",
+        "收费明细"
+      ],
+      "complianceCues": [
+        "知情同意",
+        "脱敏",
+        "授权",
+        "复核",
+        "审计",
+        "留痕"
+      ],
+      "p1": [
+        "就诊映射：就诊号 ↔ 检查检验 ↔ 收费明细 ↔ 医保结算（最小必要、优先脱敏）",
+        "发布前合规预检：隐私字段脱敏、知情同意与处方合规"
+      ]
+    },
+    "content": {
+      "label": "内容创作与出版",
+      "labelEn": "Content & Publishing",
+      "status": "configured",
+      "entityKey": "content_id / manuscript_id",
+      "assetExamples": [
+        "稿件",
+        "配图",
+        "成片",
+        "版权登记",
+        "发布记录"
+      ],
+      "complianceCues": [
+        "版权",
+        "授权",
+        "审核",
+        "署名",
+        "定稿",
+        "侵权筛查"
+      ],
+      "p1": [
+        "内容映射：content_id ↔ 稿件版本 ↔ 平台发布 ↔ 版权登记",
+        "发布前合规预检：版权授权、署名与敏感词"
+      ]
+    },
+    "manufacturing": {
+      "label": "制造与工业",
+      "labelEn": "Manufacturing",
+      "status": "configured",
+      "entityKey": "work_order_id / serial_no",
+      "assetExamples": [
+        "BOM",
+        "质检报告",
+        "工艺卡",
+        "出厂合格证"
+      ],
+      "complianceCues": [
+        "批次",
+        "追溯",
+        "质检",
+        "放行",
+        "召回",
+        "标准"
+      ],
+      "p1": [
+        "工单映射：工单 ↔ 批次序列号 ↔ 质检记录 ↔ 出厂交付",
+        "放行前合规预检：质检项缺失、批次混料与召回范围"
+      ]
+    },
+    "education": {
+      "label": "教育与培训",
+      "labelEn": "Education",
+      "status": "configured",
+      "entityKey": "enrollment_id / course_id",
+      "assetExamples": [
+        "课件",
+        "作业",
+        "成绩单",
+        "证书",
+        "缴费凭证"
+      ],
+      "complianceCues": [
+        "学籍",
+        "考勤",
+        "成绩",
+        "证书",
+        "授权",
+        "隐私"
+      ],
+      "p1": [
+        "学籍映射：学员 ↔ 选课 ↔ 作业成绩 ↔ 证书/退费",
+        "发布前合规预检：未成年人信息、广告承诺与证书资质"
+      ]
+    },
+    "government": {
+      "label": "政务与公共服务",
+      "labelEn": "Government & Public Services",
+      "status": "configured",
+      "entityKey": "case_no / approval_id",
+      "assetExamples": [
+        "申报材料",
+        "批文",
+        "证照",
+        "办件回执"
+      ],
+      "complianceCues": [
+        "受理",
+        "办结",
+        "公示",
+        "授权",
+        "留痕",
+        "法定时限"
+      ],
+      "p1": [
+        "办件映射：受理号 ↔ 申报材料 ↔ 审批环节 ↔ 证照发放",
+        "发布前合规预检：法定要件齐备性、隐私与公开范围"
+      ]
+    }
+  }
+}
