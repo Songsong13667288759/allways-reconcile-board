@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 · Privacy Policy — AllWays Reconcile Board</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt=""><span>AllWays Reconcile Board</span></a>
+    <nav class="site-nav" aria-label="站点导航">
+      <a href="index.html">首页</a><a href="support.html">支持</a><a href="terms.html">条款</a>
+    </nav>
+  </header>
+  <main class="prose">
+    <p class="eyebrow">Privacy · 隐私政策</p>
+    <h1>数据留在你的工作区。</h1>
+    <p class="fine">版本 v6.0.0 · 更新日期 2026-12-25 · 适用于 AllWays Reconcile Board 插件与公开站点</p>
+
+    <h2>概要</h2>
+    <p>AllWays Reconcile Board 运行在你本地的 DeepSeek Harness 宿主中。它不运营服务器、不创建账号、不出售数据、不使用分析或遥测。唯一的外部请求，是你在 <strong>Market</strong> 面板或 <code>allways_market_search</code> 工具中搜索时，对公开的 dsh-plugin-catalog 索引进行的一次只读获取。</p>
+
+    <h2>插件处理的数据</h2>
+    <table>
+      <thead><tr><th>数据</th><th>用途</th><th>留存位置</th></tr></thead>
+      <tbody>
+        <tr><td>当前会话 ID 与工作目录</td><td>把所有文件访问限定在当前会话的工作区</td><td>宿主内存 / 本地 HTTP 响应</td></tr>
+        <tr><td>当前会话的 DSH token meter 读数</td><td>显示上下文压力</td><td>宿主内存 / 本地 HTTP 响应</td></tr>
+        <tr><td>当前会话工作区中的文本文件（打开 Context / Workbench 时）</td><td>构成估算、账本摘录、预览与编辑</td><td>本地进程内存；账本结果返回界面</td></tr>
+        <tr><td>当前工作区的对账证据文件</td><td>六相符检查与报告</td><td>本地工作区，由你控制</td></tr>
+        <tr><td>Market 搜索词</td><td>在内存中筛选已下载的公开目录</td><td>不发送到任何地方</td></tr>
+        <tr><td>公开目录 JSON</td><td>搜索结果</td><td>内存缓存，最多 10 分钟</td></tr>
+      </tbody>
+    </table>
+    <p>插件不读取聊天消息正文、模型记忆或提示词；不把工作区路径或文件内容发送到远端；不需要 API Key 或登录凭据。</p>
+
+    <h2>网络请求</h2>
+    <ul>
+      <li>Market 搜索与 <code>allways_market_search</code> 读取：<code>https://unpkg.com/dsh-plugin-catalog/index.json</code>，失败时回退到 <code>https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json</code>。</li>
+      <li>除上述目录读取外，插件不主动发起其他网络请求，不联系作者服务器，也不自动安装更新。</li>
+      <li>你正常的 DeepSeek Harness 网络流量（模型调用、界面等）由 DSH 与模型提供方管理，不属于本插件。</li>
+    </ul>
+
+    <h2>本地写入</h2>
+    <ul>
+      <li>Reconcile 可在当前会话工作区写入：<code>_six_check_summary.json</code>、<code>六相符_逐项核对.csv</code>、<code>六相符_同步看板.md</code>，可选 <code>_six_check_baseline.json</code>、<code>六相符_审计日志.jsonl</code>，以及你主动运行旧版渲染脚本时的 HTML 看板。</li>
+      <li>Workbench 只会在你确认保存并校验真实路径位于会话工作区后，写入一个文本文件；单次上限 2 MiB。</li>
+      <li>Context 账本在系统临时目录生成结果并返回调用方，源文件不被修改。</li>
+      <li>审计链只保存时间、插件/策略版本、计数、耗时和前次哈希，不保存对话正文或凭据。</li>
+    </ul>
+
+    <h2>留存、删除与第三方</h2>
+    <p>你控制所有生成文件，可随时删除。内存中的目录缓存 10 分钟后过期，宿主重启后消失。本插件没有远端存储或数据库。Market 的反向链接会打开第三方站点（主页、仓库等），其隐私实践由该等第三方负责。</p>
+
+    <h2>联系与安全</h2>
+    <p>支持渠道见 <a href="support.html">支持页</a>。漏洞报告请使用私密渠道并遵循仓库内 <a href="https://github.com/Songsong13667288759/allways-reconcile-board/blob/main/SECURITY.md">SECURITY.md</a>。本页为简要说明；以仓库内 <a href="https://github.com/Songsong13667288759/allways-reconcile-board/blob/main/PRIVACY.md">PRIVACY.md</a> 与适用法律为准。</p>
+
+    <h2>English summary</h2>
+    <p>The plugin runs locally inside your DeepSeek Harness host. It collects no telemetry, operates no server, creates no account, and makes no analytics requests. The only outbound fetch is a read-only request for the public dsh-plugin-catalog index when you use the Market panel or the market tool. Search text is filtered locally.</p>
+    <p>Workspace files are processed locally; reconciliation outputs and workbench saves stay under your control. The audit chain stores metadata and hashes, not chat contents or credentials. See the repository <a href="https://github.com/Songsong13667288759/allways-reconcile-board/blob/main/PRIVACY.md">PRIVACY.md</a> for the full policy.</p>
+
+    <p><a href="index.html">← 返回首页</a></p>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-links"><a href="support.html">支持 · Support</a><a href="terms.html">条款 · Terms</a><a href="https://github.com/Songsong13667288759/allways-reconcile-board">GitHub</a></div>
+  </footer>
+</body>
+</html>
+

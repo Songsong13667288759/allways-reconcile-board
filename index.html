@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AllWays Reconcile Board — 六相符 · 上下文账本 · 安全体检</title>
+  <meta name="description" content="AllWays Reconcile Board 是面向 DeepSeek Harness 的原生插件：六相符对账、分层上下文账本、会话内工作台、公共插件目录与本地网络安全体检。">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/icon.svg" alt="">
+      <span>AllWays Reconcile Board</span>
+    </a>
+    <nav class="site-nav" aria-label="站点导航">
+      <a href="#capabilities">能力 / Capabilities</a>
+      <a href="#trust">证据 / Evidence</a>
+      <a href="support.html">支持</a>
+      <a href="privacy.html">隐私</a>
+      <a href="terms.html">条款</a>
+      <a href="https://github.com/Songsong13667288759/allways-reconcile-board">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">DeepSeek Harness · Native Bundle · v6.0.0</p>
+      <h1>每一笔账，<br>都有可追溯的证据。</h1>
+      <p class="lead">AllWays Reconcile Board 把六相符对账、带引用的分层上下文账本、会话内工作台、公共插件目录搜索和本地安全体检，收进同一个 DeepSeek Harness 会话视图。</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/Songsong13667288759/allways-reconcile-board/releases/tag/v6.0.0">下载 v6.0.0</a>
+        <a class="btn" href="https://github.com/Songsong13667288759/allways-reconcile-board">查看源码</a>
+        <a class="btn" href="support.html">获取支持</a>
+      </div>
+      <p class="fine">本地优先 · 可离线运行核心引擎 · 不收集遥测 · 不要求 API Key</p>
+    </section>
+
+    <section class="band" id="capabilities">
+      <p class="eyebrow">One view · Five capabilities</p>
+      <h2>五个面板，一条证据链</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">01 · Reconcile</span>
+          <h3>六相符对账</h3>
+          <p>按账号、实体、资产、报表、口径与权属六个维度核对，输出 PASS / WARN / FAIL、逐项指标和可复核的本地报告。</p>
+        </article>
+        <article class="card">
+          <span class="tag">02 · Context</span>
+          <h3>上下文账本</h3>
+          <p>读取当前会话的 token 压力与工作区构成；用可配置预算生成带来源行号的摘录，不改动任何源文件。</p>
+        </article>
+        <article class="card">
+          <span class="tag">03 · Workbench</span>
+          <h3>会话内工作台</h3>
+          <p>仅在当前会话工作目录内浏览与编辑文本文件；限制体积，拒绝符号链接越界，每次写入都留在本地边界内。</p>
+        </article>
+        <article class="card">
+          <span class="tag">04 · Market</span>
+          <h3>公共插件目录</h3>
+          <p>只读搜索公开的 dsh-plugin-catalog 索引，按关键词与分类筛选。安装与更新仍交回 DSH 的插件管理流程。</p>
+        </article>
+        <article class="card">
+          <span class="tag warm">05 · Security</span>
+          <h3>数据质量与安全体检</h3>
+          <p>以 13 项加权控制检查访问边界、数据隐私、审计证据、网络出口与供应链；屏蔽敏感命中，并给出 16 条可执行建议。</p>
+        </article>
+        <article class="card">
+          <span class="tag">Evidence</span>
+          <h3>可复核的结论</h3>
+          <p>安全体检分数、对账逐项结果与审计链都能在本地重放；适用范围与限制同样写在结果里，不把 WARN 当作 PASS。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" id="trust">
+      <div class="split">
+        <div>
+          <p class="eyebrow">Built for inspectability</p>
+          <h2>不替你相信，<br>把证据交给你。</h2>
+          <p>不联网运行核心引擎也能完成六相符检查、上下文摘录、工作台读写与安全体检。唯一的联网行为是你主动使用 Market 面板时的公共目录读取。</p>
+          <p>安全体检是基于本地数据的工程检查与合规映射，不是渗透测试、认证、法律意见或投资建议。所有扫描结果和告警都会说明边界。</p>
+        </div>
+        <ul class="numbers">
+          <li><strong>6</strong><span>相符维度 / ways</span></li>
+          <li><strong>13</strong><span>安全控制 / controls</span></li>
+          <li><strong>16</strong><span>可执行建议 / actions</span></li>
+          <li><strong>100</strong><span>分制 / points</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band language-en">
+      <p class="eyebrow">English overview</p>
+      <h2>Evidence first, from ledger to ledger.</h2>
+      <p>AllWays Reconcile Board is a native DeepSeek Harness bundle: six-way reconciliation, a cited layered context ledger, a cwd-confined file workbench, read-only public catalogue search, and a local security review.</p>
+      <p>It runs locally and collects no telemetry. The optional Market panel performs one read-only fetch of the public <code>dsh-plugin-catalog</code> index. Security findings are masked and evidence-backed; the score is an engineering review, not a certification.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/Songsong13667288759/allways-reconcile-board/releases/tag/v6.0.0">Download v6.0.0</a>
+        <a class="btn" href="support.html">Support</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="support.html">支持 · Support</a>
+      <a href="privacy.html">隐私 · Privacy</a>
+      <a href="terms.html">条款 · Terms</a>
+      <a href="https://github.com/Songsong13667288759/allways-reconcile-board/blob/main/SECURITY.md">安全报告 · Security</a>
+      <a href="https://github.com/Songsong13667288759/allways-reconcile-board">GitHub</a>
+    </div>
+    <p>© 2026 A你很陋室铭·私迎 · MIT License · v6.0.0. 独立开源项目；与所列第三方平台没有隶属或背书关系。</p>
+  </footer>
+</body>
+</html>
+

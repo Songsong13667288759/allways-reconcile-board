@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "AllWays Reconcile Board · Plugin index",
+    "zh": "AllWays Reconcile Board · 插件索引"
+  },
+  "description": {
+    "en": "A self-published plugin index for AllWays Reconcile Board (not a DeepSeek-operated source).",
+    "zh": "AllWays Reconcile Board 自发布的插件索引（非 DeepSeek 运营的官方源）。"
+  },
+  "plugins": [
+    {
+      "name": "allways-reconcile-board",
+      "title": {
+        "en": "AllWays Reconcile Board",
+        "zh": "AllWays Reconcile Board · 全能对账中枢"
+      },
+      "description": {
+        "en": "A five-in-one native DeepSeek Harness bundle: six-way reconciliation, a layered context ledger, a contained workspace workbench, read-only public plugin catalog search and an offline security review.",
+        "zh": "五合一 DSH 原生插件：六相符对账、上下文账本、安全文件工作台、公开插件目录搜索与离线网络安全体检。"
+      },
+      "icon": "icons/icon.svg",
+      "author": "A你很陋室铭·私迎",
+      "homepage": "https://songsong13667288759.github.io/allways-reconcile-board/",
+      "repository": {
+        "url": "https://github.com/Songsong13667288759/allways-reconcile-board"
+      },
+      "versions": [
+        {
+          "version": "6.0.0",
+          "publishTimestamp": 1798156800,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Songsong13667288759/allways-reconcile-board",
+            "commit": "3eec9414224f8cb4b6549407c8dca646e9ff7459"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0"
+          }
+        }
+      ]
+    }
+  ]
+}
