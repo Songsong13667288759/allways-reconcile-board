@@ -32,7 +32,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/Songsong13667288759/allways-reconcile-board",
-            "commit": "86b907aebcb18c94ee11a1ecd6f27386bbac859c"
+            "commit": "3eec9414224f8cb4b6549407c8dca646e9ff7459"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0"
